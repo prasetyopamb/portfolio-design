@@ -5,8 +5,8 @@ return <React.Fragment>
 <main className="wrap">
 <section className="page-head">
 <span className="eyebrow reveal">Selected work</span>
-<h1 className="reveal d1">Products I&rsquo;ve helped design</h1>
-<p className="reveal d2">A selection of work across e-commerce, logistics, and enterprise software &mdash; and the thinking behind each one.</p>
+<h1 className="reveal d1">Work and the thinking behind it</h1>
+<p className="reveal d2">A selection of projects, and the reasoning behind each one.</p>
 </section>
 <section className="section" style={{paddingTop:'40px'}}>
 <div className="work-grid cols-2">
