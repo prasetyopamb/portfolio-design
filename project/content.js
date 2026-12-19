@@ -64,11 +64,15 @@ externalUrl:'case-study-tokopedia-qr-login.html'},
 {slug:'jiva',company:'Tokopedia — Campaign Management',tag:'E-commerce',accent:'sky',
 title:'Cart Abandonment Widget',
 desc:'A homepage widget that brought customers back to abandoned carts, designed to coexist with everything else competing for that space.',
-externalUrl:'case-study-cart-abandonment-widget.html'}
+externalUrl:'case-study-cart-abandonment-widget.html'},
+{slug:'isabel-marant-booth',company:'Freelance \u2014 3D Exhibition Booth',tag:'3D / Exhibition',accent:'sand',
+title:'Brand Booth in 3D',
+desc:'A non-commercial exhibition booth concept: Illustrator blueprint, real-scale Blender model, renders, and an English deck.',
+externalUrl:'case-study-isabel-marant-booth.html'}
 ],
 /* image id -> data URL or path (set by the admin tool, or defaulted here). ids: hero-art, about-photo,
    about-page-photo, thumb-<slug>, detail-hero-<slug> */
-images:{'hero-art':res('hero-art','assets/hero-art.png'),'about-photo':res('about-photo','assets/about-photo.png'),'about-page-photo':res('about-photo','assets/about-photo.png'),'thumb-tokopedia':res('thumb-tokopedia','assets/thumb-tokopedia.jpg'),'detail-hero-tokopedia':res('thumb-tokopedia','assets/thumb-tokopedia.jpg'),'thumb-jiva':res('thumb-jiva','assets/thumb-jiva.jpg'),'detail-hero-jiva':res('thumb-jiva','assets/thumb-jiva.jpg'),'notfound-art':res('notfound-art','assets/notfound-art.png'),'notfound-art-dark':res('notfound-art-dark','assets/notfound-art-dark.png')}
+images:{'hero-art':res('hero-art','assets/hero-art.png'),'about-photo':res('about-photo','assets/about-photo.png'),'about-page-photo':res('about-photo','assets/about-photo.png'),'thumb-tokopedia':res('thumb-tokopedia','assets/thumb-tokopedia.jpg'),'detail-hero-tokopedia':res('thumb-tokopedia','assets/thumb-tokopedia.jpg'),'thumb-jiva':res('thumb-jiva','assets/thumb-jiva.jpg'),'thumb-isabel-marant-booth':res('thumb-isabel-marant-booth','assets/booth/01_hero_perspective.png'),'detail-hero-isabel-marant-booth':res('thumb-isabel-marant-booth','assets/booth/01_hero_perspective.png'),'detail-hero-jiva':res('thumb-jiva','assets/thumb-jiva.jpg'),'notfound-art':res('notfound-art','assets/notfound-art.png'),'notfound-art-dark':res('notfound-art-dark','assets/notfound-art-dark.png')}
 };
 const STORE_KEY='pam_content_v2';
 function isObj(x){return x&&typeof x==='object'&&!Array.isArray(x);}
