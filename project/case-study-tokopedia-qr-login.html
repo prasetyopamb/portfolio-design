@@ -40,6 +40,7 @@
   .imgbox{height:260px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #E4E4E1;border-radius:6px;overflow:hidden;}
   .imgbox img{max-width:100%;max-height:100%;width:auto;height:auto;border:none;border-radius:0;object-fit:contain;}
   .cover img{width:100%;display:block;}
+  .disclaimer{font-size:13px;color:#8A8A8A;margin-top:8px;}
 </style>
 </head>
 <body>
@@ -54,7 +55,7 @@
   <p>Desktop login relied on SMS OTP — slow, unreliable, and costly at scale. Working from a direction set with the Account Center PM, I designed the end-to-end flow for a QR-based alternative that let users authenticate through a device they were already logged into.</p>
   <div class="meta">
     <div><div class="k">Company</div><div>Tokopedia — Account Center</div></div>
-    <div><div class="k">Timeline</div><div>Jan–Feb 2021, shipped Q2 2021</div></div>
+    <div><div class="k">Timeline</div><div>March 2021</div></div>
     <div><div class="k">Role</div><div>UX Designer</div></div>
     <div><div class="k">Platform</div><div>Desktop + Mobile app</div></div>
     <div><div class="k">Industry</div><div>E-commerce</div></div>
@@ -69,7 +70,7 @@
 
 <section id="problem">
   <h2>Problem</h2>
-  <p>Desktop authentication depended entirely on infrastructure Tokopedia didn't control — telco networks and SMS gateways. When delivery was slow or failed, users had no fallback path; they could only wait, or request the code again and hope. On the business side, this dependency was also a direct, recurring cost line: every OTP sent carried a per-message cost, and desktop's share of login volume made that cost significant at scale.</p>
+  <p>Desktop authentication depended entirely on infrastructure Tokopedia didn't control — telco networks and SMS gateways. When delivery was slow or failed, users had no fallback path; they could only wait, or request the code again and hope. On the business side, this dependency was also a direct, recurring cost line: every OTP sent carried a per-message cost, and it grew with login volume.</p>
   <p>The goal wasn't simply "make login faster." It was to design a method that reduced both user friction and operational cost, while holding the same security bar as OTP — a login flow is not a place where you trade security for speed.</p>
 </section>
 
@@ -324,7 +325,8 @@
     <div class="stat"><div class="label">Login time</div><div class="val">1–2 min → &lt;1 min</div></div>
     <div class="stat"><div class="label">Auth cost savings</div><div class="val">Up to IDR 3M</div></div>
   </div>
-  <p>The jump in first-attempt success reflects the core problem QR login was built to solve: removing the SMS delivery step that caused most retries in the first place. Login time dropped correspondingly, since there was no code to wait for or type. The product team reported authentication cost savings of up to IDR 3 million by the end of 2021 — I didn't calculate this figure myself, so I'm reporting it as their measurement rather than something I independently verified.</p>
+  <p>The jump in first-attempt success reflects the core problem QR login was built to solve: removing the SMS delivery step that caused most retries in the first place. Login time dropped correspondingly, since there was no code to wait for or type. The product team reported authentication cost savings of up to IDR 3 million by the end of 2021 — I didn't calculate this figure myself, so I'm reporting it as their measurement rather than something I independently verified, and I can no longer confirm the exact amount.</p>
+  <p class="disclaimer">The 60% desktop share, the ~80% OTP first-attempt rate and the 95%+ QR figure come from my original case-study deck. I no longer have access to the source data or the people who measured it, so I can't re-verify them.</p>
 </section>
 
 <section id="reflection">

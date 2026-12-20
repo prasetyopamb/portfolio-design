@@ -10,7 +10,14 @@ return <React.Fragment>
 </section>
 <section className="section" style={{paddingTop:'40px'}}>
 <div className="work-grid cols-2">
-{PROJECTS.map((p,i)=><ProjectCard key={p.slug} p={p} twoCol delay={(i%2)+1}/>)}
+{PROJECTS.filter(p=>!p.experiment).map((p,i)=><ProjectCard key={p.slug} p={p} twoCol delay={(i%2)+1}/>)}
+</div>
+</section>
+<section className="section" id="experiments" style={{paddingTop:'24px'}}>
+<h2 className="reveal">Experiments</h2>
+<p className="reveal" style={{maxWidth:'60ch',margin:'8px 0 24px'}}>Side explorations outside my product work.</p>
+<div className="work-grid cols-2">
+{PROJECTS.filter(p=>p.experiment).map((p,i)=><ProjectCard key={p.slug} p={p} twoCol delay={(i%2)+1}/>)}
 </div>
 </section>
 </main>

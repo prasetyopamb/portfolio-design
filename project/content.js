@@ -31,7 +31,7 @@ principles:[
 ['04','Build with consistency','I favour predictable, systemic patterns that scale across teams.']
 ],
 experience:[
-['Tokopedia','Product Designer \u2014 campaign management, account security, merchant lending, payments','2019 \u2014 2022'],
+['Tokopedia','UX Designer Intern (2019), UX Designer (2020\u20132021), Product Designer (2021\u20132022) \u2014 campaign management, account security, merchant lending, payments','2019 \u2014 2022'],
 ['Jiva Agriculture Indonesia','Product Designer \u2014 crop transaction & dispatch experience','2023 \u2014 2024'],
 ['Ninja Van','Product Designer \u2014 logistics solutions for driver operations','2024 \u2014 2026']
 ],
@@ -65,7 +65,7 @@ externalUrl:'case-study-tokopedia-qr-login.html'},
 title:'Cart Abandonment Widget',
 desc:'A homepage widget that brought customers back to abandoned carts, designed to coexist with everything else competing for that space.',
 externalUrl:'case-study-cart-abandonment-widget.html'},
-{slug:'isabel-marant-booth',company:'Freelance \u2014 3D Exhibition Booth',tag:'3D / AI-assisted',accent:'sand',
+{slug:'isabel-marant-booth',experiment:true,company:'Freelance \u2014 3D Exhibition Booth',tag:'3D / AI-assisted',accent:'sand',
 title:'Brand Booth in 3D',
 desc:'A non-commercial booth concept built with AI tools, with no prior Blender experience. Real-scale 3D model, renders, and an English deck.',
 externalUrl:'case-study-isabel-marant-booth.html'}

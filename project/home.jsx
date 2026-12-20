@@ -55,7 +55,18 @@ return <React.Fragment>
 <a className="link-arrow reveal" href="work.html">View all work {Ico.arrowR({s:18})}</a>
 </div>
 <div className="work-grid">
-{PROJECTS.map((p,i)=><ProjectCard key={p.slug} p={p} delay={(i%4)+1}/>)}
+{PROJECTS.filter(p=>!p.experiment).map((p,i)=><ProjectCard key={p.slug} p={p} delay={(i%4)+1}/>)}
+</div>
+</section>
+
+<section className="section" id="experiments" style={{paddingTop:0}}>
+<div className="section-head">
+<h2 className="reveal">Experiments</h2>
+<a className="link-arrow reveal" href="work.html#experiments">View all {Ico.arrowR({s:18})}</a>
+</div>
+<p className="reveal" style={{maxWidth:'60ch',margin:'0 0 24px'}}>Side explorations outside my product work.</p>
+<div className="work-grid">
+{PROJECTS.filter(p=>p.experiment).map((p,i)=><ProjectCard key={p.slug} p={p} delay={(i%4)+1}/>)}
 </div>
 </section>
 
